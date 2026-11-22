@@ -219,7 +219,7 @@
   "chambres": 2,
   "terrain": "741 m²",
   "prix": 132000,
-  "statut": "Sous offre",
+  "statut": "Sous compromis",
   "url": "https://bskimmobilier.com/bien/sanxay/maison-de-76-m/348000?from=agent",
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/a6e174e7-09f1-468d-8871-4f2dbc520250/47ac00c6-e3f1-48b3-94d4-86af30de0055/c/Eob3HBq6JKV5UjJRuTF02e6WvqHTd7XVbUfA7RXr-branded.jpg"
  },
@@ -278,5 +278,19 @@
   "statut": "",
   "url": "https://bskimmobilier.com/bien/chauvigny/terrain-de-353-m/354078?from=agent",
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/0f363ddb-8490-4430-87e1-1cc12d658fec/64e61b72-47a5-47cf-8a5a-90adf831c6bf/c/bCxc12tWRRRADAISNLL9yXvnjNoUO6lBc2NRfI6j-branded.jpg"
+ },
+ {
+  "id": 354646,
+  "commune": "Pamproux",
+  "cp": "",
+  "type": "Maison",
+  "surface": 105,
+  "pieces": null,
+  "chambres": null,
+  "terrain": null,
+  "prix": 219000,
+  "statut": "",
+  "url": "https://bskimmobilier.com/bien/pamproux/maison-de-105-m/354646?from=agent",
+  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/bef37626-7124-42bc-88a3-2d36132895ce/1e367538-a305-40d3-82d2-64dcb9818709/c/lVMrWPqkqbp1ETPKSf9AdqWk1ZVLgDN6p0araTxO-branded.jpg"
  }
 ]
