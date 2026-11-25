@@ -263,7 +263,7 @@
   "prix": 2088000,
   "statut": "Coup de coeur",
   "url": "https://bskimmobilier.com/bien/benest/chateau-de-716-m/352671?from=agent",
-  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/a6fb7e60-d2ae-4bf4-a000-8715a853959a/eb7dcf39-0777-436f-a2ab-2357547b85da/c/uILC8Cdm3hv1cknbfrcKZYAL3rTBgJfBa5BsQBrO-branded.jpg"
+  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/a6fb7e60-d2ae-4bf4-a000-8715a853959a/cd32d301-3432-4461-8acf-c6d96d5a551c/c/OcaFdrALiCDQWgqoTctS0wfzTENgRoetfzW1oWBZ-branded.jpg"
  },
  {
   "id": 354078,
@@ -291,6 +291,20 @@
   "prix": 219000,
   "statut": "",
   "url": "https://bskimmobilier.com/bien/pamproux/maison-de-105-m/354646?from=agent",
-  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/bef37626-7124-42bc-88a3-2d36132895ce/1e367538-a305-40d3-82d2-64dcb9818709/c/lVMrWPqkqbp1ETPKSf9AdqWk1ZVLgDN6p0araTxO-branded.jpg"
+  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/bef37626-7124-42bc-88a3-2d36132895ce/6c245338-05b3-4465-a00d-be95ca23e849/c/IE5Tile8F1xOERArq91I9t01i6QF9QJwqph38ADj-branded.jpg"
+ },
+ {
+  "id": 354872,
+  "commune": "L Isle Jourdain",
+  "cp": "",
+  "type": "Maison",
+  "surface": 80,
+  "pieces": null,
+  "chambres": null,
+  "terrain": null,
+  "prix": 49000,
+  "statut": "",
+  "url": "https://bskimmobilier.com/bien/l-isle-jourdain/maison-de-80-m/354872?from=agent",
+  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/cbb2963e-0a5f-4af1-908c-09026ca6a3dc/bde06c49-b410-4e5a-8cf5-5284375ad3a0/c/3xMBW5Whe7xA220G3zbsoekaR90gwkebP1oIOKeO-branded.jpg"
  }
 ]
