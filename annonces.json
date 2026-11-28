@@ -14,20 +14,6 @@
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/929ef2d8-b88e-4db1-9d03-beab707b3ccf/97c0c7a4-d3fe-4d2b-aff3-737c3d74895a/c/Z9MajNCfI24Lk7lHHJyFaTRoFsdY2HiOhCxx6cYj-branded.jpg"
  },
  {
-  "id": 291757,
-  "commune": "Curzay-sur-Vonne",
-  "cp": "86600",
-  "type": "Terrain",
-  "surface": 575,
-  "pieces": null,
-  "chambres": null,
-  "terrain": null,
-  "prix": 3900,
-  "statut": "Sous compromis",
-  "url": "https://bskimmobilier.com/bien/curzay-sur-vonne/terrain-de-575-m/291757?from=agent",
-  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/17a3babf-47b9-47f5-835f-6218d59b3792/e9ee7f5d-73be-4dde-88cc-0b75b1f40397/c/zVxUMnY65tnJnVInuOD0M49gDvmrYw4mcyb22q5X-branded.jpg"
- },
- {
   "id": 310579,
   "commune": "Jazeneuil",
   "cp": "86600",
@@ -96,20 +82,6 @@
   "statut": "",
   "url": "https://bskimmobilier.com/bien/sanxay/maison-de-192-m/323015?from=agent",
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/15adfdde-bfc9-45b2-bcc1-4988878bfe31/fbab542a-6235-4c05-bd86-9ef1995da3f1/c/6349wm1kKEq2K1YiLimNSVuqi0paLFAKJcm3ApFM-branded.jpg"
- },
- {
-  "id": 326157,
-  "commune": "Migne-Auxances",
-  "cp": "86440",
-  "type": "Immeuble",
-  "surface": 101,
-  "pieces": 6,
-  "chambres": null,
-  "terrain": "936 m²",
-  "prix": 210000,
-  "statut": "Investisseur",
-  "url": "https://bskimmobilier.com/bien/migne-auxances/immeuble-de-101-m/326157?from=agent",
-  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/7a03ff47-5159-4634-b967-b3d57225aa1f/17f89d57-d920-4264-a18d-5843330233a4/c/GwCq5d7EN9lDjCay5IlbDR7YzTNSnlkGrSRuvG3T-branded.jpg"
  },
  {
   "id": 327352,
@@ -246,7 +218,7 @@
   "pieces": 11,
   "chambres": null,
   "terrain": "599 m²",
-  "prix": 272000,
+  "prix": 250000,
   "statut": "",
   "url": "https://bskimmobilier.com/bien/rouille/immeuble-de-205-m/351215?from=agent",
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/eed574b8-55cc-495e-874e-7038be7e3535/2a97e3c2-0b52-464f-8cc9-7a09ba939680/c/tUgbZxVhZQUPbHXcPse2LZ86vwwazQQpjLVonbk3-branded.jpg"
@@ -306,5 +278,19 @@
   "statut": "",
   "url": "https://bskimmobilier.com/bien/l-isle-jourdain/maison-de-80-m/354872?from=agent",
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/cbb2963e-0a5f-4af1-908c-09026ca6a3dc/bde06c49-b410-4e5a-8cf5-5284375ad3a0/c/3xMBW5Whe7xA220G3zbsoekaR90gwkebP1oIOKeO-branded.jpg"
+ },
+ {
+  "id": 355127,
+  "commune": "Migne Auxances",
+  "cp": "",
+  "type": "Immeuble",
+  "surface": 101,
+  "pieces": null,
+  "chambres": null,
+  "terrain": null,
+  "prix": 195000,
+  "statut": "",
+  "url": "https://bskimmobilier.com/bien/migne-auxances/immeuble-de-101-m/355127?from=agent",
+  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/a7be2d40-109d-4984-a87a-2af3648498ec/2443de97-251a-480b-8018-93c5db78ac42/c/rvaZaOL1EirXXPWCQv9fhOVWbqilf0014Al5Oa9y-branded.jpg"
  }
 ]
