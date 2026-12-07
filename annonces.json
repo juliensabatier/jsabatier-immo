@@ -235,7 +235,7 @@
   "prix": 6500,
   "statut": "",
   "url": "https://bskimmobilier.com/bien/chauvigny/terrain-de-353-m/354078?from=agent",
-  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/0f363ddb-8490-4430-87e1-1cc12d658fec/64e61b72-47a5-47cf-8a5a-90adf831c6bf/c/bCxc12tWRRRADAISNLL9yXvnjNoUO6lBc2NRfI6j-branded.jpg"
+  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/0f363ddb-8490-4430-87e1-1cc12d658fec/8067ef2b-784a-4779-953d-af45b387783c/c/XJN9S1xicqAd3ru5zlwcnyRxzLK5aVVWxcWHqS44-branded.jpg"
  },
  {
   "id": 354646,
@@ -278,5 +278,19 @@
   "statut": "",
   "url": "https://bskimmobilier.com/bien/migne-auxances/immeuble-de-101-m/355127?from=agent",
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/a7be2d40-109d-4984-a87a-2af3648498ec/2443de97-251a-480b-8018-93c5db78ac42/c/rvaZaOL1EirXXPWCQv9fhOVWbqilf0014Al5Oa9y-branded.jpg"
+ },
+ {
+  "id": 356023,
+  "commune": "Craon",
+  "cp": "",
+  "type": "Maison",
+  "surface": 89,
+  "pieces": null,
+  "chambres": null,
+  "terrain": null,
+  "prix": 97000,
+  "statut": "",
+  "url": "https://bskimmobilier.com/bien/craon/maison-de-89-m/356023?from=agent",
+  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/492c562d-2fd2-41f5-b8cb-9ffd28074ce4/83f669d4-0c3e-4052-90da-c5db1713d1ff/c/SiKwY0klVBPg378D3xckG1K0ncCdfltR1dOjNmc7-branded.jpg"
  }
 ]
