@@ -252,20 +252,6 @@
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/bef37626-7124-42bc-88a3-2d36132895ce/6c245338-05b3-4465-a00d-be95ca23e849/c/IE5Tile8F1xOERArq91I9t01i6QF9QJwqph38ADj-branded.jpg"
  },
  {
-  "id": 354872,
-  "commune": "L Isle Jourdain",
-  "cp": "",
-  "type": "Maison",
-  "surface": 80,
-  "pieces": null,
-  "chambres": null,
-  "terrain": null,
-  "prix": 49000,
-  "statut": "",
-  "url": "https://bskimmobilier.com/bien/l-isle-jourdain/maison-de-80-m/354872?from=agent",
-  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/cbb2963e-0a5f-4af1-908c-09026ca6a3dc/bde06c49-b410-4e5a-8cf5-5284375ad3a0/c/3xMBW5Whe7xA220G3zbsoekaR90gwkebP1oIOKeO-branded.jpg"
- },
- {
   "id": 355127,
   "commune": "Migne Auxances",
   "cp": "",
@@ -292,5 +278,33 @@
   "statut": "",
   "url": "https://bskimmobilier.com/bien/craon/maison-de-89-m/356023?from=agent",
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/492c562d-2fd2-41f5-b8cb-9ffd28074ce4/83f669d4-0c3e-4052-90da-c5db1713d1ff/c/SiKwY0klVBPg378D3xckG1K0ncCdfltR1dOjNmc7-branded.jpg"
+ },
+ {
+  "id": 356431,
+  "commune": "Saint Sauvant",
+  "cp": "",
+  "type": "Maison",
+  "surface": 401,
+  "pieces": null,
+  "chambres": null,
+  "terrain": null,
+  "prix": 362000,
+  "statut": "",
+  "url": "https://bskimmobilier.com/bien/saint-sauvant/maison-de-401-m/356431?from=agent",
+  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/5ef0c59c-b2f9-46b0-b158-7b8780b37d98/7c2ff2ab-8ecc-4dee-b0be-754e04080920/c/zO0fKrpJXk5HMuBXqtc8FXQuxghgQoxgb8RthUBU-branded.jpg"
+ },
+ {
+  "id": 356598,
+  "commune": "Celle Levescault",
+  "cp": "",
+  "type": "Maison",
+  "surface": 127,
+  "pieces": null,
+  "chambres": null,
+  "terrain": null,
+  "prix": 162000,
+  "statut": "",
+  "url": "https://bskimmobilier.com/bien/celle-levescault/maison-de-127-m/356598?from=agent",
+  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/e8e482cc-047e-421c-b3ba-cee60dab7b0d/6c5a2777-eb2e-4b88-ae2e-c525e8556ddb/c/L2PFwi1rfm3hoitv3ZXmMVUyECmXXt90gvHdMuHz-branded.jpg"
  }
 ]
