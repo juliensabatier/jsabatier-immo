@@ -121,7 +121,7 @@
   "chambres": 2,
   "terrain": "2 189 m²",
   "prix": 90000,
-  "statut": "Nouveauté",
+  "statut": "Sous offre",
   "url": "https://bskimmobilier.com/bien/rouille/maison-de-105-m/334067?from=agent",
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/6c26974d-2f5c-43f7-bfe8-3e19a6ce68f4/2a828630-bbdb-4770-aced-87e63134f3b0/c/hQMjoXWLQgeb19ZUwe3ruTTJuLDV1KFXNYaMBYGX-branded.jpg"
  },
@@ -261,7 +261,7 @@
   "chambres": null,
   "terrain": null,
   "prix": 97000,
-  "statut": "",
+  "statut": "Sous offre",
   "url": "https://bskimmobilier.com/bien/craon/maison-de-89-m/356023?from=agent",
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/492c562d-2fd2-41f5-b8cb-9ffd28074ce4/83f669d4-0c3e-4052-90da-c5db1713d1ff/c/SiKwY0klVBPg378D3xckG1K0ncCdfltR1dOjNmc7-branded.jpg"
  },
@@ -289,8 +289,36 @@
   "chambres": null,
   "terrain": null,
   "prix": 162000,
-  "statut": "",
+  "statut": "Sous offre",
   "url": "https://bskimmobilier.com/bien/celle-levescault/maison-de-127-m/356598?from=agent",
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/e8e482cc-047e-421c-b3ba-cee60dab7b0d/027ed155-0e30-47c8-adbc-a251286147e3/c/EzeH1PJgfS564kTEYDTw2kxhkfPzwMgiLdA6YtLa-branded.jpg"
+ },
+ {
+  "id": 356868,
+  "commune": "Pamproux",
+  "cp": "",
+  "type": "Maison",
+  "surface": 160,
+  "pieces": null,
+  "chambres": null,
+  "terrain": null,
+  "prix": 152000,
+  "statut": "",
+  "url": "https://bskimmobilier.com/bien/pamproux/maison-de-160-m/356868?from=agent",
+  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/411b6201-3cbb-4524-a82a-e59767787667/ebeb883a-8de8-4cb5-8f22-a6b5ebf677f1/c/NLx60KoR7ycbNmAQFRbeK3CzqhLaWMJnqabQQ1S8-branded.jpg"
+ },
+ {
+  "id": 357017,
+  "commune": "Rouille",
+  "cp": "",
+  "type": "Maison",
+  "surface": 114,
+  "pieces": null,
+  "chambres": null,
+  "terrain": null,
+  "prix": 149900,
+  "statut": "Coup de coeur",
+  "url": "https://bskimmobilier.com/bien/rouille/maison-de-114-m/357017?from=agent",
+  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/30d337c2-4069-4067-a216-6b2c4e8ba016/9e66eb43-e318-4ceb-82f3-55e48b1523d2/c/z0I7EFLBIcUTwmc7zCzVTRaDZcbmlqmv3o34ZbC0-branded.jpg"
  }
 ]
