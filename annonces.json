@@ -9,7 +9,7 @@
   "chambres": 5,
   "terrain": "3 369 m²",
   "prix": 208900,
-  "statut": "Sous compromis",
+  "statut": "",
   "url": "https://bskimmobilier.com/bien/rouille/maison-de-220-m/285600?from=agent",
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/929ef2d8-b88e-4db1-9d03-beab707b3ccf/97c0c7a4-d3fe-4d2b-aff3-737c3d74895a/c/Z9MajNCfI24Lk7lHHJyFaTRoFsdY2HiOhCxx6cYj-branded.jpg"
  },
@@ -275,7 +275,7 @@
   "chambres": null,
   "terrain": null,
   "prix": 362000,
-  "statut": "",
+  "statut": "Coup de coeur",
   "url": "https://bskimmobilier.com/bien/saint-sauvant/maison-de-401-m/356431?from=agent",
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/5ef0c59c-b2f9-46b0-b158-7b8780b37d98/7c2ff2ab-8ecc-4dee-b0be-754e04080920/c/zO0fKrpJXk5HMuBXqtc8FXQuxghgQoxgb8RthUBU-branded.jpg"
  },
@@ -320,5 +320,19 @@
   "statut": "Coup de coeur",
   "url": "https://bskimmobilier.com/bien/rouille/maison-de-114-m/357017?from=agent",
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/30d337c2-4069-4067-a216-6b2c4e8ba016/9e66eb43-e318-4ceb-82f3-55e48b1523d2/c/z0I7EFLBIcUTwmc7zCzVTRaDZcbmlqmv3o34ZbC0-branded.jpg"
+ },
+ {
+  "id": 357074,
+  "commune": "Saint Sauvant",
+  "cp": "",
+  "type": "Maison",
+  "surface": 192,
+  "pieces": null,
+  "chambres": null,
+  "terrain": null,
+  "prix": 235000,
+  "statut": "",
+  "url": "https://bskimmobilier.com/bien/saint-sauvant/maison-de-192-m/357074?from=agent",
+  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/53fc0be6-b4cd-40b0-9df9-f79f502b6eae/2cb01e15-5635-48eb-b377-740c5f8d0d7f/c/llAdFmnqVfPC7rDRohECw6VhGlsKUNP1gtwc2RDu-branded.jpg"
  }
 ]
