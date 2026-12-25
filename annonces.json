@@ -247,23 +247,9 @@
   "chambres": null,
   "terrain": null,
   "prix": 97000,
-  "statut": "Sous offre",
+  "statut": "Sous compromis",
   "url": "https://bskimmobilier.com/bien/craon/maison-de-89-m/356023?from=agent",
   "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/492c562d-2fd2-41f5-b8cb-9ffd28074ce4/83f669d4-0c3e-4052-90da-c5db1713d1ff/c/SiKwY0klVBPg378D3xckG1K0ncCdfltR1dOjNmc7-branded.jpg"
- },
- {
-  "id": 356431,
-  "commune": "Saint Sauvant",
-  "cp": "",
-  "type": "Maison",
-  "surface": 401,
-  "pieces": null,
-  "chambres": null,
-  "terrain": null,
-  "prix": 362000,
-  "statut": "Coup de coeur",
-  "url": "https://bskimmobilier.com/bien/saint-sauvant/maison-de-401-m/356431?from=agent",
-  "img": "https://d3co7sr323ligs.cloudfront.net/data/ads/5ef0c59c-b2f9-46b0-b158-7b8780b37d98/7c2ff2ab-8ecc-4dee-b0be-754e04080920/c/zO0fKrpJXk5HMuBXqtc8FXQuxghgQoxgb8RthUBU-branded.jpg"
  },
  {
   "id": 356598,
